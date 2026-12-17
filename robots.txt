@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://wish0214xd-beep.github.io/pixel-hero-rpg/sitemap.xml
